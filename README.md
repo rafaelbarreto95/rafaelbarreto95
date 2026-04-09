@@ -20,7 +20,6 @@ Sou um desenvolvedor Front-End em formação, focado em criar interfaces moderna
 <li>Portfólio pessoal</li>
 </ul>
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=rafaelbarreto95)](https://github.com/anuraghazra/github-readme-stats)
 
   
   📫Contato
